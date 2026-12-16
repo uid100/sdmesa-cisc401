@@ -175,7 +175,6 @@
         "title": "Module 15 - Course Wrap-Up",
         "pages": {
           "overview": {  "title": "Module Overview", "type": "content", "source": "content/15/overview.html"},
-          "end": { "title": "End of Module 15: Course Wrap-Up", "type": "content", "source": "content/end-module.html" },
           "agenda": { "title": "Agenda", "type": "content", "source": "content/15/00-agenda.html" },
           "introduction": { "title": "Introduction", "type": "content", "source": "content/15/01-introduction.html" },
           "outcomes": { "title": "Course Outcomes", "type": "content", "source": "content/15/02-learning-outcomes.html" },
@@ -184,7 +183,8 @@
           "analytics": { "title": "Data Analytics and Visualization", "type": "content", "source": "content/15/05-analytics.html" },
           "scenarios": { "title": "Workplace Scenarios", "type": "content", "source": "content/15/06-workplace-scenarios.html" },
           "prof-dev": { "title": "Professional Development", "type": "content", "source": "content/15/07-professional-development.html" },
-          "closing": { "title": "Reflection", "type": "content", "source": "content/15/08-closing-reflection.html" }
+          "closing": { "title": "Reflection", "type": "content", "source": "content/15/08-closing-reflection.html" },
+          "end": { "title": "End of Module 15: Course Wrap-Up", "type": "content", "source": "content/end-module.html" }
         }
       },
       "99": {
